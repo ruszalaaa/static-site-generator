@@ -2,7 +2,7 @@ from textnode import TextNode, TextType
 
 
 def main():
-    dummy_text_node = TextNode("hello", TextType.PLAIN, "https://www.boot.dev")
+    dummy_text_node = TextNode("hello", TextType.TEXT, "https://www.boot.dev")
     print(dummy_text_node)
 
 
